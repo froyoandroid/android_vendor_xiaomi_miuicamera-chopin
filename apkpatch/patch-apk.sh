@@ -23,4 +23,5 @@ for i in zi.infolist():
     zo.writestr(n,data)
 zo.close(); print('apk rebuilt')
 P
+python3 $W/disallow_backup.py $W/MiuiCamera-patched.apk
 cd $W; rm -rf work
